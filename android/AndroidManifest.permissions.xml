@@ -1,0 +1,4 @@
+<!-- This prototype uses the system file picker and SMS composer. It does not
+     require direct storage, SMS-sending, notification, or boot permissions. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+</manifest>
